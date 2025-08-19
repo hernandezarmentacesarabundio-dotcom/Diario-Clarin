@@ -1,0 +1,39 @@
+@charset "utf-8";
+@import url("menu.css");
+@import url("carrusel.css");
+@import url("noticias.css");
+@import url("contenidosnacionales.css");
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-image:url(../imagenes/fondo.jpg) ;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+header{
+    width: 1150px;
+    height: 80px;
+    background-color: rgba(138, 4, 4);
+    margin: auto;
+}
+
+#contenedor {
+    width: 1150px;
+    height: 900px;
+    margin: auto;
+    background-color: rgba(214, 222, 230);
+}
+
+#titulo{ font-family: 'Times New Roman', Times, serif;
+    color: rgb(255, 255, 255);
+    font-size: 44px;
+    padding: 10px 150px 5px 150px;
+    text-align: center;
+
+    
+}
